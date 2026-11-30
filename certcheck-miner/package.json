@@ -1,0 +1,1 @@
+{"description":"Telegraph miner serving SSL_VERIFICATION_CERT via live TLS handshake checks","engines":{"node":">=18"},"name":"certcheck-miner","private":true,"scripts":{"start":"node server.js","test:local":"bash test-local.sh"},"type":"commonjs","version":"0.1.0"}
