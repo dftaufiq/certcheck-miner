@@ -1,0 +1,31 @@
+{
+  "asked_at": "2026-11-29T12:39:36Z",
+  "miner_id": 7312077,
+  "rail": "escrow",
+  "status": 200,
+  "receipt": null,
+  "body": {
+    "miner_id": "7312077",
+    "miner_name": "CertCheck \u2014 Live TLS Certificate Verification",
+    "endpoint": "/ssl-check",
+    "result": {
+      "certificate_valid": true
+    },
+    "result_shape": "intent",
+    "format_version": 1,
+    "field_status": {
+      "certificate_valid": "ok"
+    },
+    "input": {
+      "host": "google.com"
+    },
+    "input_schema_version": 4,
+    "cost_usd": 0.01,
+    "duration_ms": 897,
+    "timestamp": "2026-11-29T12:39:36.130992984Z",
+    "reasoning": "Intent: miner certcheck-id given by the caller\nMiner: input schema v4 mapped in code to GET /ssl-check",
+    "intent": "SSL_VERIFICATION_CERT",
+    "intent_version": 1,
+    "signal_hash": "0xcc34890301fb398ecc2aefdd1407c70761fcfc1009ca55fe71f969989813ba64"
+  }
+}
