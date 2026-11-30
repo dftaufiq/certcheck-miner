@@ -20,6 +20,10 @@ const HOST_RE = /^(?=.{1,253}$)([a-zA-Z0-9]([a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?\.)+[
 // same public origin as the miner itself.
 const MINER_YAML = __MINER_YAML__;
 
+// Account-registered variant (id 7312078, slug certcheck-dias), injected
+// from ../miner-dias.yaml the same way. Served at /miner-dias.yaml.
+const MINER_YAML_DIAS = __MINER_YAML_DIAS__;
+
 function json(obj, status = 200) {
   return new Response(JSON.stringify(obj), {
     status,
@@ -99,6 +103,12 @@ export default {
 
     if (url.pathname === '/miner.yaml') {
       return new Response(MINER_YAML, {
+        headers: { 'Content-Type': 'text/yaml; charset=utf-8' },
+      });
+    }
+
+    if (url.pathname === '/miner-dias.yaml') {
+      return new Response(MINER_YAML_DIAS, {
         headers: { 'Content-Type': 'text/yaml; charset=utf-8' },
       });
     }
